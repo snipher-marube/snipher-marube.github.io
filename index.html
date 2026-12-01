@@ -3,11 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>html,body{background:#dfe0dc}</style>
+  <script>document.documentElement.classList.add("js");</script>
   <title>Snipher Marube | Full-stack Software Engineer (Python, Django)</title>
   <meta name="description" content="Snipher Marube is a full-stack software engineer in Nairobi, Kenya, building Python and Django platforms with PostgreSQL, Celery and Redis. Six projects in production, including DawaTrack and Waks.ai.">
   <meta name="author" content="Snipher Marube">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#f6f7f4">
+  <meta name="theme-color" content="#dfe0dc">
   <link rel="canonical" href="https://snipher-marube.github.io/">
 
   <meta property="og:type" content="profile">
@@ -35,10 +37,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/img/snipher-marube-400.jpg" imagesrcset="assets/img/snipher-marube-400.jpg 400w, assets/img/snipher-marube.jpg 800w" imagesizes="(min-width: 640px) 288px, 160px">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/snipher-marube.jpg" imagesrcset="assets/img/snipher-marube-400.jpg 400w, assets/img/snipher-marube.jpg 800w" imagesizes="(min-width: 901px) 830px, 100vw">
   <link rel="stylesheet" href="assets/css/style.css">
-
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -67,353 +68,431 @@
     "Redis",
     "GitHub Actions",
     "Sentry",
+    "FastAPI",
+    "Vue",
     "REST APIs"
   ]
 }
   </script>
 </head>
 <body>
-  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">Skip to main content</a>
+  <a href="#main" class="skip">Skip to main content</a>
 
-  <header class="border-b border-line">
-    <div class="mx-auto flex max-w-page flex-wrap items-center justify-between gap-4 px-5 py-5 sm:px-8">
-      <a href="#main" class="font-mono text-[15px] font-medium" aria-label="Snipher Marube, back to top">snipher.marube</a>
-      <nav aria-label="Main" class="flex flex-wrap gap-x-6 gap-y-2 text-[15px] text-neutral-700">
-        <a href="#projects" class="hover:text-ink">Projects</a>
-        <a href="#open-source" class="hover:text-ink">Open source</a>
-        <a href="#stack" class="hover:text-ink">Stack</a>
-        <a href="#contact" class="hover:text-ink">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <main id="main" tabindex="-1">
 
-  <main id="main" tabindex="-1" class="focus:outline-none">
-    <!-- Intro -->
-    <section aria-label="Introduction" class="mx-auto grid max-w-page items-center gap-10 px-5 pb-14 pt-12 sm:px-8 md:grid-cols-[1fr_auto] md:gap-16 md:pt-20">
-      <div>
-        <p class="font-mono text-sm text-moss-700">Full-stack software engineer, Nairobi</p>
-        <h1 class="mt-4 text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">Snipher Marube</h1>
-        <p class="mt-6 max-w-xl text-lg leading-relaxed text-neutral-700">
-          I build web platforms with Python and Django and keep them running in production.
-          Most of my work sits on the backend: data models, REST APIs, background jobs,
-          deployment pipelines and the Linux servers underneath. The six projects below were
-          built from scratch and taken to production, either solo or with me leading the engineering.
-        </p>
-        <div class="mt-8 flex flex-wrap items-center gap-3">
-          <a href="#projects" class="rounded-md bg-ink px-5 py-3 text-[15px] font-medium text-paper hover:bg-neutral-800">View projects</a>
-          <a href="mailto:sniphermarube@gmail.com" class="rounded-md border border-ink px-5 py-3 text-[15px] font-medium hover:bg-white">Email me</a>
-        </div>
-        <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2 font-mono text-sm text-neutral-700">
-          <a href="https://github.com/snipher-marube" target="_blank" rel="noopener noreferrer" class="hover:text-ink">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
-          <a href="https://www.linkedin.com/in/abel-marube-2653403a1" target="_blank" rel="noopener noreferrer" class="hover:text-ink">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
-          <a href="https://x.com/snipherdev" target="_blank" rel="noopener noreferrer" class="hover:text-ink">X<span class="sr-only"> (opens in a new tab)</span></a>
+  <!-- Hero -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <div class="wrap hero-inner">
+
+      <div class="hero-top">
+        <nav class="seg rise" aria-label="Main" style="--d:.05s">
+          <span class="slider" aria-hidden="true"></span>
+          <a href="#top" class="on" aria-current="page">Intro</a>
+          <a href="#projects">Work</a>
+          <a href="#open-source">Open source</a>
+          <a href="#stack">Stack</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="top-right rise" style="--d:.12s">
+          <p class="clock mono">Nairobi, Kenya<br><b id="clock">EAT</b></p>
+          <a href="mailto:sniphermarube@gmail.com" class="btn btn-ink" aria-label="Email me">
+            <span class="txt">Email me</span>
+            <span class="disc" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a>
         </div>
       </div>
-      <img src="assets/img/snipher-marube-400.jpg"
-           srcset="assets/img/snipher-marube-400.jpg 400w, assets/img/snipher-marube.jpg 800w"
-           sizes="(min-width: 640px) 288px, 160px"
-           alt="Portrait of Snipher Marube" width="800" height="800" fetchpriority="high" decoding="async"
-           class="order-first h-40 w-40 rounded-2xl border border-line object-cover sm:h-56 sm:w-56 md:order-last md:h-72 md:w-72">
-    </section>
 
-    <!-- Numbers -->
-    <section aria-label="At a glance" class="border-y border-line bg-white">
-      <dl class="mx-auto grid max-w-page grid-cols-2 px-5 sm:px-8 md:grid-cols-4">
-        <div class="py-7 pr-4">
-          <dt class="text-sm text-neutral-600">Platforms in production</dt>
-          <dd class="mt-1 text-4xl font-semibold tabular-nums">6</dd>
+      <h1 class="title">
+        <span class="line"><span style="--d:.15s">Snipher</span></span>
+        <span class="line"><span style="--d:.26s">Marube</span></span>
+      </h1>
+
+      <div class="about">
+        <p class="label mono rise" style="--d:.45s"><i></i>About</p>
+        <p class="rise" style="--d:.5s">Full-stack software engineer in Nairobi. I build web platforms with Python and Django and keep them running in production.</p>
+        <a href="#projects" class="btn btn-ink rise" style="--d:.55s">
+          View projects
+          <span class="disc down" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span>
+        </a>
+      </div>
+
+      <figure class="hero-photo" data-drift>
+        <img src="assets/img/snipher-marube.jpg" srcset="assets/img/snipher-marube-400.jpg 400w, assets/img/snipher-marube.jpg 800w" sizes="(min-width: 901px) 830px, 100vw" alt="Portrait of Snipher Marube" width="800" height="800" fetchpriority="high" decoding="async">
+      </figure>
+
+      <div class="plate rise" style="--d:.7s" aria-hidden="true">
+        <span class="mark">SM</span>
+        <span>
+          <span class="name">snipher.marube</span><br>
+          <span class="role">Python · Django · PostgreSQL</span>
+        </span>
+      </div>
+
+      <div class="stats">
+        <div class="stat stat-dark rise" style="--d:.6s">
+          <p class="num" data-count="6">6</p>
+          <p class="cap">Platforms in production</p>
+          <ul aria-label="Live platforms">
+            <li>DawaTrack</li><li>Waks.ai</li><li>BWI</li><li>BLWI</li><li>Agrotech</li><li>SokoFarm</li>
+          </ul>
         </div>
-        <div class="border-l border-line py-7 pl-5 pr-4">
-          <dt class="text-sm text-neutral-600">Years with Python and Django</dt>
-          <dd class="mt-1 text-4xl font-semibold tabular-nums">5</dd>
+        <div class="stat stat-light rise" style="--d:.66s">
+          <p class="num" data-count="5">5</p>
+          <p class="cap">Years with Python and Django</p>
+          <p class="foot mono">Backend, APIs, jobs, servers</p>
         </div>
-        <div class="border-t border-line py-7 pr-4 md:border-l md:border-t-0 md:pl-5">
-          <dt class="text-sm text-neutral-600">Cut in API response time</dt>
-          <dd class="mt-1 text-4xl font-semibold tabular-nums">62%</dd>
+      </div>
+
+      <aside class="side" aria-label="Status and latest build">
+        <span class="chip rise" style="--d:.5s">
+          <span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m3.5 8.5 3 3 6-7"/></svg></span>
+          Open to freelance builds
+        </span>
+        <p class="avail rise" style="--d:.58s">Available for<br>backend and<br><span><i></i>full-stack roles</span></p>
+
+        <div class="latest rise" style="--d:.72s">
+          <div class="latest-head">
+            <span>Latest build<b>Math Tutor AI</b></span>
+            <span class="mono">[2026]</span>
+          </div>
+          <a class="latest-card" href="https://github.com/snipher-marube/math-tutor-ai" target="_blank" rel="noopener noreferrer" aria-label="Math Tutor AI on GitHub (opens in a new tab)">
+            <span class="sum" aria-hidden="true">7+5=<s>75</s></span>
+            <span class="hint">Spots the mistake and explains what &ldquo;+&rdquo; means. Runs offline.</span>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a>
         </div>
-        <div class="border-l border-t border-line py-7 pl-5 pr-4 md:border-t-0">
-          <dt class="text-sm text-neutral-600">Fewer production bugs</dt>
-          <dd class="mt-1 text-4xl font-semibold tabular-nums">25%</dd>
-        </div>
-      </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Bar -->
+  <div class="bar" aria-hidden="true">
+    <div class="wrap">
+      <span class="k">6 live <em>/ 2 open source</em></span>
+      <a href="#about" class="mid k" tabindex="-1">Scroll down <span class="arrow"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a>
+      <span class="k right"><em>Built, shipped,</em> maintained</span>
+    </div>
+  </div>
+
+  <div class="night">
+
+    <!-- Statement -->
+    <section class="statement" id="about" aria-label="About">
+      <div class="wrap">
+        <p class="big" data-fill>Most of my work sits on the backend: data models, REST APIs, background jobs, deployment pipelines and the Linux servers underneath. The six platforms below were built from scratch and taken to production, either solo or with me leading the engineering.</p>
+        <p class="sub reveal">Python and Django, from the first data model to the server it runs on. <span>Based in Nairobi.</span></p>
+      </div>
     </section>
 
     <!-- Projects -->
-    <section id="projects" class="mx-auto max-w-page px-5 py-16 sm:px-8 md:py-20" aria-labelledby="projects-heading">
-      <h2 id="projects-heading" class="text-3xl font-bold tracking-tight">Projects</h2>
-      <p class="mt-3 max-w-2xl text-neutral-600">
-        Everything here is running on a real domain. Each entry shows my role, how the system
-        is built and the stack it runs on.
-      </p>
-
-      <div class="mt-10 divide-y divide-line border-y border-line">
-
-        <article class="grid gap-4 py-8 md:grid-cols-[16rem_1fr] md:gap-10">
-          <div>
-            <h3 class="text-xl font-semibold">DawaTrack</h3>
-            <p class="mt-1 text-sm text-neutral-600">Health product traceability</p>
-            <a class="project-link mt-3 inline-block" href="https://dawatrack.com/" target="_blank" rel="noopener noreferrer">dawatrack.com<span class="sr-only"> (opens in a new tab)</span></a>
-            <dl class="mt-4 space-y-2 text-sm">
-              <div><dt class="text-neutral-600">Role</dt><dd class="font-medium">Founder and sole engineer</dd></div>
-              <div><dt class="text-neutral-600">Status</dt><dd class="font-medium">National sandbox checks passed, Nov 2026</dd></div>
-            </dl>
+    <section id="projects" class="work" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <div class="panel reveal">
+          <div class="section-head">
+            <h2 id="projects-heading">Six platforms<br>in production</h2>
+            <p>Everything here is running on a real domain. Each entry shows my role, how the system is built and the stack it runs on.</p>
           </div>
-          <div class="text-neutral-700">
-            <p>Reporting platform that submits medicine traceability events to Kenya's national Track &amp; Trace system for distributors, wholesalers, importers and pharmacy software vendors. GS1 DataMatrix reporting becomes mandatory in Kenya from January 2027.</p>
-            <h4 class="mt-5 font-mono text-xs uppercase tracking-wider text-neutral-600">How it's built</h4>
-            <ul class="mt-2 list-disc space-y-2 pl-5 marker:text-moss-600">
-              <li>One ingestion layer for four sources: SAP Business One, CSV uploads, a partner REST API and warehouse barcode scans. All of them are normalised into a single event model in PostgreSQL, so validation and reporting only have to be written once.</li>
-              <li>Validation runs before anything leaves the system. GS1 identifiers (GTIN, SSCC, GLN) and DataMatrix fields are parsed and checked, and an incomplete event, such as one missing a GLN or expiry date, is held with a specific reason instead of being rejected by the national endpoint.</li>
-              <li>Valid events are serialised to GS1 EPCIS 2.0 and submitted under each business's own national key. Every response from the national system is stored against its event, which gives each client a full audit trail.</li>
-              <li>A separate sandbox environment lets integrators and pharmacy software vendors test their data end to end before going live.</li>
-            </ul>
-            <div class="mt-5 flex flex-wrap gap-2">
-              <span class="tag">Django</span><span class="tag">Django REST Framework</span><span class="tag">PostgreSQL</span><span class="tag">Celery</span><span class="tag">Redis</span><span class="tag">GS1 EPCIS 2.0</span><span class="tag">Linux VPS</span><span class="tag">Sentry</span>
+
+          <article class="proj">
+            <span class="idx mono">01</span>
+            <div>
+              <h3>DawaTrack</h3>
+              <p class="what">Health product traceability</p>
+              <a class="project-link" href="https://dawatrack.com/" target="_blank" rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span><span class="sr-only">Live: </span>dawatrack.com<span class="sr-only"> (opens in a new tab)</span></a>
+              <dl class="facts"><div><dt>Role</dt><dd>Founder and sole engineer</dd></div><div><dt>Status</dt><dd>National sandbox checks passed, Nov 2026</dd></div></dl>
             </div>
-          </div>
-        </article>
-
-        <article class="grid gap-4 py-8 md:grid-cols-[16rem_1fr] md:gap-10">
-          <div>
-            <h3 class="text-xl font-semibold">Waks.ai</h3>
-            <p class="mt-1 text-sm text-neutral-600">Voice and SMS access to local opportunities</p>
-            <a class="project-link mt-3 inline-block" href="https://waks.ai/" target="_blank" rel="noopener noreferrer">waks.ai<span class="sr-only"> (opens in a new tab)</span></a>
-            <dl class="mt-4 space-y-2 text-sm">
-              <div><dt class="text-neutral-600">Role</dt><dd class="font-medium">Lead engineer, team project</dd></div>
-              <div><dt class="text-neutral-600">Status</dt><dd class="font-medium">Pilot live in Makadara, Nairobi, independently evaluated</dd></div>
-            </dl>
-          </div>
-          <div class="text-neutral-700">
-            <p>Connects young people in Makadara sub-county to catering courses, ward bursaries and local jobs over a plain phone call. No app, data bundle or airtime needed, and callers can speak Kiswahili, Sheng or English.</p>
-            <h4 class="mt-5 font-mono text-xs uppercase tracking-wider text-neutral-600">How it's built</h4>
-            <ul class="mt-2 list-disc space-y-2 pl-5 marker:text-moss-600">
-              <li>Two entry points, one flow. A USSD session or a missed call both hit Africa's Talking webhooks, which trigger a free toll-free callback. The user's session carries through from the menu to the call to the follow-up SMS with their options, fares and referral code.</li>
-              <li>Answers are grounded in a reviewed catalogue. Every option a caller hears or receives must reference a catalogue entry, and a validator blocks any response without one before it is spoken or sent. The service cannot promise a bursary or job that does not exist.</li>
-              <li>The catalogue is built per sub-county from public documents, and each entry is approved by an analyst before it goes live.</li>
-              <li>Privacy is part of the data model. Consent is asked first, questions are limited to what each programme's eligibility rules need, referral codes do not identify the caller, and county officials only see aggregate figures.</li>
-              <li>Callbacks and SMS run as background jobs, so a slow carrier response never holds up a live session.</li>
-            </ul>
-            <div class="mt-5 flex flex-wrap gap-2">
-              <span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Africa's Talking (USSD, SMS, Voice)</span><span class="tag">Celery</span><span class="tag">Redis</span>
+            <div class="body">
+              <p>Reporting platform that submits medicine traceability events to Kenya's national Track &amp; Trace system for distributors, wholesalers, importers and pharmacy software vendors. GS1 DataMatrix reporting becomes mandatory in Kenya from January 2027.</p>
+              <h4 class="mono">How it's built</h4>
+              <ul><li>One ingestion layer for four sources: SAP Business One, CSV uploads, a partner REST API and warehouse barcode scans. All of them are normalised into a single event model in PostgreSQL, so validation and reporting only have to be written once.</li><li>Validation runs before anything leaves the system. GS1 identifiers (GTIN, SSCC, GLN) and DataMatrix fields are parsed and checked, and an incomplete event, such as one missing a GLN or expiry date, is held with a specific reason instead of being rejected by the national endpoint.</li><li>Valid events are serialised to GS1 EPCIS 2.0 and submitted under each business's own national key. Every response from the national system is stored against its event, which gives each client a full audit trail.</li><li>A separate sandbox environment lets integrators and pharmacy software vendors test their data end to end before going live.</li></ul>
+              <div class="tags"><span class="tag">Django</span><span class="tag">Django REST Framework</span><span class="tag">PostgreSQL</span><span class="tag">Celery</span><span class="tag">Redis</span><span class="tag">GS1 EPCIS 2.0</span><span class="tag">Linux VPS</span><span class="tag">Sentry</span></div>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <article class="grid gap-4 py-8 md:grid-cols-[16rem_1fr] md:gap-10">
-          <div>
-            <h3 class="text-xl font-semibold">BWI Digital Skills Academy</h3>
-            <p class="mt-1 text-sm text-neutral-600">Cohort-based learning platform</p>
-            <a class="project-link mt-3 inline-block" href="https://bwiacademy.com/" target="_blank" rel="noopener noreferrer">bwiacademy.com<span class="sr-only"> (opens in a new tab)</span></a>
-            <dl class="mt-4 space-y-2 text-sm">
-              <div><dt class="text-neutral-600">Role</dt><dd class="font-medium">Lead engineer, team project</dd></div>
-              <div><dt class="text-neutral-600">Status</dt><dd class="font-medium">Platform live, first programmes in preparation</dd></div>
-            </dl>
-          </div>
-          <div class="text-neutral-700">
-            <p>Online academy for Blooming World International where learners work through project-based courses with a cohort, and mentors review real work instead of quiz scores.</p>
-            <h4 class="mt-5 font-mono text-xs uppercase tracking-wider text-neutral-600">How it's built</h4>
-            <ul class="mt-2 list-disc space-y-2 pl-5 marker:text-moss-600">
-              <li>Cohort scheduling drives access. Each cohort has its own start date, and modules unlock for the whole group week by week, so content access is computed from the learner's cohort rather than stored per learner.</li>
-              <li>Project review is modelled as a state machine: submitted, approved, or returned for revision with written mentor feedback. Every transition is recorded, so learners and mentors can see the full history of a submission.</li>
-              <li>Certificates are issued only when every lesson is complete and every assessment has passed. The check runs on the server, so a certificate cannot be generated from a partial record.</li>
-              <li>Role-based access for learners, mentors and admins, including an application flow for experienced learners to become mentors. Learner portfolios are private by default and published only by the learner.</li>
-            </ul>
-            <div class="mt-5 flex flex-wrap gap-2">
-              <span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Celery</span><span class="tag">Redis</span><span class="tag">Tailwind CSS</span>
+          <article class="proj">
+            <span class="idx mono">02</span>
+            <div>
+              <h3>Waks.ai</h3>
+              <p class="what">Voice and SMS access to local opportunities</p>
+              <a class="project-link" href="https://waks.ai/" target="_blank" rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span><span class="sr-only">Live: </span>waks.ai<span class="sr-only"> (opens in a new tab)</span></a>
+              <dl class="facts"><div><dt>Role</dt><dd>Lead engineer, team project</dd></div><div><dt>Status</dt><dd>Pilot live in Makadara, Nairobi, independently evaluated</dd></div></dl>
             </div>
-          </div>
-        </article>
-
-        <article class="grid gap-4 py-8 md:grid-cols-[16rem_1fr] md:gap-10">
-          <div>
-            <h3 class="text-xl font-semibold">Blooming World International</h3>
-            <p class="mt-1 text-sm text-neutral-600">Non-profit website, East Africa</p>
-            <a class="project-link mt-3 inline-block" href="https://blwi.org/en/" target="_blank" rel="noopener noreferrer">blwi.org<span class="sr-only"> (opens in a new tab)</span></a>
-            <dl class="mt-4 space-y-2 text-sm">
-              <div><dt class="text-neutral-600">Role</dt><dd class="font-medium">Backend developer, Blooming World International</dd></div>
-              <div><dt class="text-neutral-600">Status</dt><dd class="font-medium">Live</dd></div>
-            </dl>
-          </div>
-          <div class="text-neutral-700">
-            <p>Public website for an African-led non-profit working on early childhood development, foundational literacy and numeracy, and youth skills across East Africa.</p>
-            <h4 class="mt-5 font-mono text-xs uppercase tracking-wider text-neutral-600">How it's built</h4>
-            <ul class="mt-2 list-disc space-y-2 pl-5 marker:text-moss-600">
-              <li>Eight languages served from one codebase. URLs are prefixed by locale (<code class="font-mono text-sm">/en/</code>, <code class="font-mono text-sm">/sw/</code> and so on), and content models carry a translation per language so editors can publish without touching code.</li>
-              <li>Staff manage projects, research and policy papers, impact reports and news through a custom admin, with reports and publications grouped so they can be filtered by theme and year.</li>
-              <li>A whistleblowing channel takes confidential reports through the site and stores them with access limited to designated staff.</li>
-            </ul>
-            <div class="mt-5 flex flex-wrap gap-2">
-              <span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Django i18n</span><span class="tag">JavaScript</span><span class="tag">Linux VPS</span>
+            <div class="body">
+              <p>Connects young people in Makadara sub-county to catering courses, ward bursaries and local jobs over a plain phone call. No app, data bundle or airtime needed, and callers can speak Kiswahili, Sheng or English.</p>
+              <h4 class="mono">How it's built</h4>
+              <ul><li>Two entry points, one flow. A USSD session or a missed call both hit Africa's Talking webhooks, which trigger a free toll-free callback. The user's session carries through from the menu to the call to the follow-up SMS with their options, fares and referral code.</li><li>Answers are grounded in a reviewed catalogue. Every option a caller hears or receives must reference a catalogue entry, and a validator blocks any response without one before it is spoken or sent. The service cannot promise a bursary or job that does not exist.</li><li>The catalogue is built per sub-county from public documents, and each entry is approved by an analyst before it goes live.</li><li>Privacy is part of the data model. Consent is asked first, questions are limited to what each programme's eligibility rules need, referral codes do not identify the caller, and county officials only see aggregate figures.</li><li>Callbacks and SMS run as background jobs, so a slow carrier response never holds up a live session.</li></ul>
+              <div class="tags"><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Africa's Talking (USSD, SMS, Voice)</span><span class="tag">Celery</span><span class="tag">Redis</span></div>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <article class="grid gap-4 py-8 md:grid-cols-[16rem_1fr] md:gap-10">
-          <div>
-            <h3 class="text-xl font-semibold">Agrotech Plus</h3>
-            <p class="mt-1 text-sm text-neutral-600">Farm-to-buyer market access, Kenya</p>
-            <a class="project-link mt-3 inline-block" href="https://agrotekplus.com/" target="_blank" rel="noopener noreferrer">agrotekplus.com<span class="sr-only"> (opens in a new tab)</span></a>
-            <dl class="mt-4 space-y-2 text-sm">
-              <div><dt class="text-neutral-600">Role</dt><dd class="font-medium">Full-stack developer</dd></div>
-              <div><dt class="text-neutral-600">Status</dt><dd class="font-medium">Live</dd></div>
-            </dl>
-          </div>
-          <div class="text-neutral-700">
-            <p>Platform for an agricultural company that collects produce at the farm gate, grades it and sells it to verified buyers without brokers.</p>
-            <h4 class="mt-5 font-mono text-xs uppercase tracking-wider text-neutral-600">How it's built</h4>
-            <ul class="mt-2 list-disc space-y-2 pl-5 marker:text-moss-600">
-              <li>One account model for farmers and buyers. A user can register as a farmer, a buyer or both, and each role gets its own onboarding form and profile fields.</li>
-              <li>Registrations land in an admin dashboard where the team verifies farmers and buyers before they are matched.</li>
-              <li>Service pages (solar cold storage, irrigation, dryers, field advisories), annual reports, the blog and volunteer sign-ups are all editable by staff, so the site changes without a deploy.</li>
-            </ul>
-            <div class="mt-5 flex flex-wrap gap-2">
-              <span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">JavaScript</span><span class="tag">Linux VPS</span>
+          <article class="proj">
+            <span class="idx mono">03</span>
+            <div>
+              <h3>BWI Digital Skills Academy</h3>
+              <p class="what">Cohort-based learning platform</p>
+              <a class="project-link" href="https://bwiacademy.com/" target="_blank" rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span><span class="sr-only">Live: </span>bwiacademy.com<span class="sr-only"> (opens in a new tab)</span></a>
+              <dl class="facts"><div><dt>Role</dt><dd>Lead engineer, team project</dd></div><div><dt>Status</dt><dd>Platform live, first programmes in preparation</dd></div></dl>
             </div>
-          </div>
-        </article>
-
-        <article class="grid gap-4 py-8 md:grid-cols-[16rem_1fr] md:gap-10">
-          <div>
-            <h3 class="text-xl font-semibold">SokoFarm</h3>
-            <p class="mt-1 text-sm text-neutral-600">Agri-inputs for farmers, Kenya</p>
-            <a class="project-link mt-3 inline-block" href="https://www.sokofarm.com/" target="_blank" rel="noopener noreferrer">sokofarm.com<span class="sr-only"> (opens in a new tab)</span></a>
-            <dl class="mt-4 space-y-2 text-sm">
-              <div><dt class="text-neutral-600">Role</dt><dd class="font-medium">Full-stack developer</dd></div>
-              <div><dt class="text-neutral-600">Status</dt><dd class="font-medium">Live</dd></div>
-            </dl>
-          </div>
-          <div class="text-neutral-700">
-            <p>The agri-inputs arm of the Agrotech Plus group, where farmers browse and order inputs for the season. It runs on its own domain and is linked from the Agrotech Plus solutions catalogue.</p>
-            <h4 class="mt-5 font-mono text-xs uppercase tracking-wider text-neutral-600">How it's built</h4>
-            <ul class="mt-2 list-disc space-y-2 pl-5 marker:text-moss-600">
-              <li>Product catalogue organised by input category, with stock and pricing managed by staff through the admin.</li>
-              <li>Order requests are captured on the site and routed to the team for confirmation and delivery.</li>
-              <li>Built to load quickly on low-end Android phones over mobile data, which is how most of its farmers reach it.</li>
-            </ul>
-            <div class="mt-5 flex flex-wrap gap-2">
-              <span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">JavaScript</span><span class="tag">Linux VPS</span>
+            <div class="body">
+              <p>Online academy for Blooming World International where learners work through project-based courses with a cohort, and mentors review real work instead of quiz scores.</p>
+              <h4 class="mono">How it's built</h4>
+              <ul><li>Cohort scheduling drives access. Each cohort has its own start date, and modules unlock for the whole group week by week, so content access is computed from the learner's cohort rather than stored per learner.</li><li>Project review is modelled as a state machine: submitted, approved, or returned for revision with written mentor feedback. Every transition is recorded, so learners and mentors can see the full history of a submission.</li><li>Certificates are issued only when every lesson is complete and every assessment has passed. The check runs on the server, so a certificate cannot be generated from a partial record.</li><li>Role-based access for learners, mentors and admins, including an application flow for experienced learners to become mentors. Learner portfolios are private by default and published only by the learner.</li></ul>
+              <div class="tags"><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Celery</span><span class="tag">Redis</span><span class="tag">Tailwind CSS</span></div>
             </div>
-          </div>
-        </article>
+          </article>
 
+          <article class="proj">
+            <span class="idx mono">04</span>
+            <div>
+              <h3>Blooming World International</h3>
+              <p class="what">Non-profit website, East Africa</p>
+              <a class="project-link" href="https://blwi.org/en/" target="_blank" rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span><span class="sr-only">Live: </span>blwi.org<span class="sr-only"> (opens in a new tab)</span></a>
+              <dl class="facts"><div><dt>Role</dt><dd>Backend developer, Blooming World International</dd></div><div><dt>Status</dt><dd>Live</dd></div></dl>
+            </div>
+            <div class="body">
+              <p>Public website for an African-led non-profit working on early childhood development, foundational literacy and numeracy, and youth skills across East Africa.</p>
+              <h4 class="mono">How it's built</h4>
+              <ul><li>Eight languages served from one codebase. URLs are prefixed by locale (<code class="mono">/en/</code>, <code class="mono">/sw/</code> and so on), and content models carry a translation per language so editors can publish without touching code.</li><li>Staff manage projects, research and policy papers, impact reports and news through a custom admin, with reports and publications grouped so they can be filtered by theme and year.</li><li>A whistleblowing channel takes confidential reports through the site and stores them with access limited to designated staff.</li></ul>
+              <div class="tags"><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Django i18n</span><span class="tag">JavaScript</span><span class="tag">Linux VPS</span></div>
+            </div>
+          </article>
+
+          <article class="proj">
+            <span class="idx mono">05</span>
+            <div>
+              <h3>Agrotech Plus</h3>
+              <p class="what">Farm-to-buyer market access, Kenya</p>
+              <a class="project-link" href="https://agrotekplus.com/" target="_blank" rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span><span class="sr-only">Live: </span>agrotekplus.com<span class="sr-only"> (opens in a new tab)</span></a>
+              <dl class="facts"><div><dt>Role</dt><dd>Full-stack developer</dd></div><div><dt>Status</dt><dd>Live</dd></div></dl>
+            </div>
+            <div class="body">
+              <p>Platform for an agricultural company that collects produce at the farm gate, grades it and sells it to verified buyers without brokers.</p>
+              <h4 class="mono">How it's built</h4>
+              <ul><li>One account model for farmers and buyers. A user can register as a farmer, a buyer or both, and each role gets its own onboarding form and profile fields.</li><li>Registrations land in an admin dashboard where the team verifies farmers and buyers before they are matched.</li><li>Service pages (solar cold storage, irrigation, dryers, field advisories), annual reports, the blog and volunteer sign-ups are all editable by staff, so the site changes without a deploy.</li></ul>
+              <div class="tags"><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">JavaScript</span><span class="tag">Linux VPS</span></div>
+            </div>
+          </article>
+
+          <article class="proj">
+            <span class="idx mono">06</span>
+            <div>
+              <h3>SokoFarm</h3>
+              <p class="what">Agri-inputs for farmers, Kenya</p>
+              <a class="project-link" href="https://www.sokofarm.com/" target="_blank" rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span><span class="sr-only">Live: </span>sokofarm.com<span class="sr-only"> (opens in a new tab)</span></a>
+              <dl class="facts"><div><dt>Role</dt><dd>Full-stack developer</dd></div><div><dt>Status</dt><dd>Live</dd></div></dl>
+            </div>
+            <div class="body">
+              <p>The agri-inputs arm of the Agrotech Plus group, where farmers browse and order inputs for the season. It runs on its own domain and is linked from the Agrotech Plus solutions catalogue.</p>
+              <h4 class="mono">How it's built</h4>
+              <ul><li>Product catalogue organised by input category, with stock and pricing managed by staff through the admin.</li><li>Order requests are captured on the site and routed to the team for confirmation and delivery.</li><li>Built to load quickly on low-end Android phones over mobile data, which is how most of its farmers reach it.</li></ul>
+              <div class="tags"><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">JavaScript</span><span class="tag">Linux VPS</span></div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- Open source -->
-    <section id="open-source" class="border-t border-line" aria-labelledby="open-source-heading">
-      <div class="mx-auto max-w-page px-5 py-16 sm:px-8 md:py-20">
-        <h2 id="open-source-heading" class="text-3xl font-bold tracking-tight">Open source</h2>
-        <article class="mt-8 grid gap-4 md:grid-cols-[16rem_1fr] md:gap-10">
-          <div>
-            <h3 class="text-xl font-semibold">codespaces-django</h3>
-            <p class="mt-1 text-sm text-neutral-600">GitHub's official Django template for Codespaces</p>
-            <a class="project-link mt-3 inline-block" href="https://github.com/github/codespaces-django" target="_blank" rel="noopener noreferrer">github/codespaces-django<span class="sr-only"> (opens in a new tab)</span></a>
-            <dl class="mt-4 space-y-2 text-sm">
-              <div><dt class="text-neutral-600">Role</dt><dd class="font-medium">Contributor, 2023 to 2024</dd></div>
-            </dl>
+    <section id="open-source" class="work" aria-labelledby="open-source-heading">
+      <div class="wrap">
+        <div class="panel reveal">
+          <div class="section-head">
+            <h2 id="open-source-heading">Open source</h2>
+            <p>A tutor I build in the open, and a template GitHub ships to every developer who opens a Django codespace.</p>
           </div>
-          <div class="text-neutral-700">
-            <p>The starter project GitHub offers developers who open a Django codespace. My changes are merged into its main branch.</p>
-            <ul class="mt-4 list-disc space-y-2 pl-5 marker:text-moss-600">
-              <li>Upgraded the template from Django 4.2 to Django 5.0 and updated the README to match.</li>
-              <li>Added static and media file serving so new projects handle assets correctly out of the box.</li>
-              <li>Kept dependencies current with requirements updates.</li>
-            </ul>
-            <a class="project-link mt-5 inline-block" href="https://github.com/github/codespaces-django/commits?author=snipher-marube" target="_blank" rel="noopener noreferrer">View my commits<span class="sr-only"> (opens in a new tab)</span></a>
-          </div>
-        </article>
+
+          <article class="proj">
+            <span class="idx mono">01</span>
+            <div>
+              <h3>Math Tutor AI</h3>
+              <p class="what">Offline maths tutor for Grades 1 to 3</p>
+              <a class="project-link" href="https://github.com/snipher-marube/math-tutor-ai" target="_blank" rel="noopener noreferrer"><span class="repo-dot" aria-hidden="true"></span>snipher-marube/math-tutor-ai<span class="sr-only"> (opens in a new tab)</span></a>
+              <dl class="facts"><div><dt>Role</dt><dd>Creator and maintainer</dd></div><div><dt>Status</dt><dd>v0.3, early stage, Windows and Linux installers</dd></div></dl>
+            </div>
+            <div class="body">
+              <p>Open-source maths tutor for Kenyan children in Lower Primary, aligned to the CBE curriculum. It runs entirely on the learner's laptop, with no internet, data bundle or cloud account.</p>
+              <h4 class="mono">How it's built</h4>
+              <ul><li>A teaching engine in Python decides what each child learns next, generates problems and works out the answers itself. Correct answers are always calculated in code, never trusted to the model.</li><li>Answer checking recognises specific mistakes, so 7&nbsp;+&nbsp;5&nbsp;=&nbsp;75 gets help with what &ldquo;+&rdquo; means, and hints come before answers.</li><li>A small local model through Ollama only handles wording and Kenyan stories. FastAPI serves the engine to a Vue frontend on the same machine.</li><li>Counting and Grade 1 to 2 addition work end to end today.</li></ul>
+              <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Vue</span><span class="tag">Ollama</span><span class="tag">pytest</span></div>
+            </div>
+          </article>
+
+          <article class="proj">
+            <span class="idx mono">02</span>
+            <div>
+              <h3>codespaces-django</h3>
+              <p class="what">GitHub's official Django template for Codespaces</p>
+              <a class="project-link" href="https://github.com/github/codespaces-django" target="_blank" rel="noopener noreferrer"><span class="repo-dot" aria-hidden="true"></span>github/codespaces-django<span class="sr-only"> (opens in a new tab)</span></a>
+              <dl class="facts"><div><dt>Role</dt><dd>Contributor, 2023 to 2024</dd></div></dl>
+            </div>
+            <div class="body">
+              <p>The starter project GitHub offers developers who open a Django codespace. My changes are merged into its main branch.</p>
+              <ul><li>Upgraded the template from Django 4.2 to Django 5.0 and updated the README to match.</li><li>Added static and media file serving so new projects handle assets correctly out of the box.</li><li>Kept dependencies current with requirements updates.</li></ul>
+              <a class="project-link" href="https://github.com/github/codespaces-django/commits?author=snipher-marube" target="_blank" rel="noopener noreferrer">View my commits<span class="sr-only"> (opens in a new tab)</span></a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- Stack -->
-    <section id="stack" class="border-t border-line bg-white" aria-labelledby="stack-heading">
-      <div class="mx-auto max-w-page px-5 py-16 sm:px-8 md:py-20">
-        <h2 id="stack-heading" class="text-3xl font-bold tracking-tight">Stack</h2>
-        <p class="mt-3 max-w-2xl text-neutral-600">What I use to build, ship and run these projects.</p>
-
-        <dl class="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+    <section id="stack" class="stack" aria-labelledby="stack-heading">
+      <div class="wrap">
+        <div class="panel reveal">
           <div>
-            <dt class="font-mono text-xs uppercase tracking-wider text-neutral-600">Backend</dt>
-            <dd class="mt-3 flex flex-wrap gap-2">
-              <span class="tag">Python</span><span class="tag">Django</span><span class="tag">Django REST Framework</span>
-            </dd>
+            <h2 id="stack-heading">The stack<br>behind the<br>work</h2>
+            <p class="lede">What I use to build, ship and run these projects.</p>
           </div>
-          <div>
-            <dt class="font-mono text-xs uppercase tracking-wider text-neutral-600">Databases</dt>
-            <dd class="mt-3 flex flex-wrap gap-2">
-              <span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">Redis</span>
-            </dd>
-          </div>
-          <div>
-            <dt class="font-mono text-xs uppercase tracking-wider text-neutral-600">Background jobs</dt>
-            <dd class="mt-3 flex flex-wrap gap-2">
-              <span class="tag">Celery</span><span class="tag">Celery Beat</span><span class="tag">Redis broker</span>
-            </dd>
-          </div>
-          <div>
-            <dt class="font-mono text-xs uppercase tracking-wider text-neutral-600">Frontend</dt>
-            <dd class="mt-3 flex flex-wrap gap-2">
-              <span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">Tailwind CSS</span>
-            </dd>
-          </div>
-          <div>
-            <dt class="font-mono text-xs uppercase tracking-wider text-neutral-600">CI/CD and deployment</dt>
-            <dd class="mt-3 flex flex-wrap gap-2">
-              <span class="tag">GitHub Actions</span><span class="tag">Linux VPS</span><span class="tag">Vercel</span><span class="tag">Heroku</span><span class="tag">Supabase</span>
-            </dd>
-          </div>
-          <div>
-            <dt class="font-mono text-xs uppercase tracking-wider text-neutral-600">Monitoring</dt>
-            <dd class="mt-3 flex flex-wrap gap-2">
-              <span class="tag">Sentry</span>
-            </dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="border-t border-line" aria-labelledby="contact-heading">
-      <div class="mx-auto grid max-w-page gap-10 px-5 py-16 sm:px-8 md:grid-cols-2 md:py-20">
-        <div>
-          <h2 id="contact-heading" class="text-3xl font-bold tracking-tight">Contact</h2>
-          <p class="mt-3 max-w-md text-neutral-600">
-            Open to backend and full-stack roles, and to freelance builds for businesses and NGOs.
-            Email is the fastest way to reach me.
-          </p>
+          <dl class="groups">
+            <div class="group lit">
+              <dt class="mono">Backend</dt>
+              <dd><span class="tag">Python</span><span class="tag">Django</span><span class="tag">Django REST Framework</span><span class="tag">FastAPI</span></dd>
+            </div>
+            <div class="group">
+              <dt class="mono">Databases</dt>
+              <dd><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">Redis</span></dd>
+            </div>
+            <div class="group">
+              <dt class="mono">Background jobs</dt>
+              <dd><span class="tag">Celery</span><span class="tag">Celery Beat</span><span class="tag">Redis broker</span></dd>
+            </div>
+            <div class="group">
+              <dt class="mono">Frontend</dt>
+              <dd><span class="tag">JavaScript</span><span class="tag">Vue</span><span class="tag">HTML</span><span class="tag">Tailwind CSS</span></dd>
+            </div>
+            <div class="group">
+              <dt class="mono">CI/CD and deployment</dt>
+              <dd><span class="tag">GitHub Actions</span><span class="tag">Linux VPS</span><span class="tag">Vercel</span><span class="tag">Heroku</span><span class="tag">Supabase</span></dd>
+            </div>
+            <div class="group">
+              <dt class="mono">Monitoring</dt>
+              <dd><span class="tag">Sentry</span></dd>
+            </div>
+          </dl>
         </div>
-        <ul class="divide-y divide-line border-y border-line text-[15px]">
-          <li class="flex flex-wrap justify-between gap-2 py-4">
-            <span class="text-neutral-600">Email</span>
-            <a href="mailto:sniphermarube@gmail.com" class="font-medium [overflow-wrap:anywhere] hover:text-moss-700">sniphermarube@gmail.com</a>
-          </li>
-          <li class="flex flex-wrap justify-between gap-2 py-4">
-            <span class="text-neutral-600">Phone</span>
-            <a href="tel:+254798393182" aria-label="Call +254 798 393 182" class="font-medium hover:text-moss-700">+254 798 393 182</a>
-          </li>
-          <li class="flex flex-wrap justify-between gap-2 py-4">
-            <span class="text-neutral-600">GitHub</span>
-            <a href="https://github.com/snipher-marube" target="_blank" rel="noopener noreferrer" class="font-medium hover:text-moss-700">snipher-marube<span class="sr-only"> (opens in a new tab)</span></a>
-          </li>
-          <li class="flex flex-wrap justify-between gap-2 py-4">
-            <span class="text-neutral-600">LinkedIn</span>
-            <a href="https://www.linkedin.com/in/abel-marube-2653403a1" target="_blank" rel="noopener noreferrer" class="font-medium hover:text-moss-700">Snipher Marube<span class="sr-only"> (opens in a new tab)</span></a>
-          </li>
-          <li class="flex flex-wrap justify-between gap-2 py-4">
-            <span class="text-neutral-600">X</span>
-            <a href="https://x.com/snipherdev" target="_blank" rel="noopener noreferrer" class="font-medium hover:text-moss-700">@snipherdev<span class="sr-only"> (opens in a new tab)</span></a>
-          </li>
-        </ul>
       </div>
     </section>
+  </div>
+
+  <!-- Contact -->
+  <section id="contact" class="contact" aria-labelledby="contact-heading">
+    <div class="wrap">
+      <div class="reveal">
+        <h2 id="contact-heading">Have a<br>platform<br>to build?</h2>
+        <p class="lede">Open to backend and full-stack roles, and to freelance builds for businesses and NGOs. Email is the fastest way to reach me.</p>
+        <a href="mailto:sniphermarube@gmail.com" class="btn btn-ink">
+          Email me
+          <span class="disc" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+        </a>
+      </div>
+      <div class="rows reveal">
+        <a href="mailto:sniphermarube@gmail.com"><span class="k">Email</span><span class="v">sniphermarube@gmail.com</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11 11 5M6 5h5v5"/></svg></span></a>
+        <a href="tel:+254798393182" aria-label="Call +254 798 393 182"><span class="k">Phone</span><span class="v">+254 798 393 182</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11 11 5M6 5h5v5"/></svg></span></a>
+        <a href="https://github.com/snipher-marube" target="_blank" rel="noopener noreferrer"><span class="k">GitHub</span><span class="v">snipher-marube<span class="sr-only"> (opens in a new tab)</span></span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11 11 5M6 5h5v5"/></svg></span></a>
+        <a href="https://www.linkedin.com/in/abel-marube-2653403a1" target="_blank" rel="noopener noreferrer"><span class="k">LinkedIn</span><span class="v">Snipher Marube<span class="sr-only"> (opens in a new tab)</span></span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11 11 5M6 5h5v5"/></svg></span></a>
+        <a href="https://x.com/snipherdev" target="_blank" rel="noopener noreferrer"><span class="k">X</span><span class="v">@snipherdev<span class="sr-only"> (opens in a new tab)</span></span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11 11 5M6 5h5v5"/></svg></span></a>
+      </div>
+    </div>
+  </section>
   </main>
 
-  <footer class="border-t border-line">
-    <div class="mx-auto flex max-w-page flex-wrap justify-between gap-2 px-5 py-6 font-mono text-xs text-neutral-600 sm:px-8">
+  <footer class="foot-bar">
+    <div class="wrap mono">
       <span>&copy; <span id="year">2026</span> Snipher Marube</span>
+      <span>Nairobi, Kenya · HTML + Tailwind CSS on GitHub Pages</span>
     </div>
   </footer>
 
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script>
+  (function () {
+    var root = document.documentElement;
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Entrance: two frames after load, with a safety net so nothing stays hidden.
+    function ready() { root.classList.add("ready"); }
+    requestAnimationFrame(function () { requestAnimationFrame(ready); });
+    setTimeout(ready, 1200);
+
+    // Nairobi clock
+    var clock = document.getElementById("clock");
+    function tick() {
+      try {
+        clock.textContent = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Africa/Nairobi" }).format(new Date()) + " EAT";
+      } catch (e) {}
+    }
+    tick(); setInterval(tick, 30000);
+
+    // Segmented nav: black pill follows hover, rests on the current section
+    var seg = document.querySelector(".seg"), slider = seg.querySelector(".slider");
+    var links = [].slice.call(seg.querySelectorAll("a"));
+    var current = links[0];
+    function moveTo(a) {
+      slider.style.width = a.offsetWidth + "px";
+      slider.style.transform = "translateX(" + a.offsetLeft + "px)";
+      links.forEach(function (l) { l.classList.toggle("on", l === a); });
+    }
+    links.forEach(function (a) {
+      a.addEventListener("mouseenter", function () { moveTo(a); });
+      a.addEventListener("focus", function () { moveTo(a); });
+      a.addEventListener("click", function () { current = a; });
+    });
+    seg.addEventListener("mouseleave", function () { moveTo(current); });
+    moveTo(current);
+    if (document.fonts) document.fonts.ready.then(function () { moveTo(current); });
+    window.addEventListener("resize", function () { moveTo(current); });
+
+    // Count up
+    function countUp(el) {
+      var to = +el.dataset.count, t0 = null;
+      if (reduce) return;
+      el.textContent = "0";
+      function step(t) {
+        if (!t0) t0 = t;
+        var p = Math.min((t - t0) / 1400, 1), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(to * e);
+        if (p < 1) requestAnimationFrame(step);
+      }
+      setTimeout(function () { requestAnimationFrame(step); }, 600);
+    }
+    [].forEach.call(document.querySelectorAll("[data-count]"), countUp);
+
+    // Scroll reveals
+    var io = "IntersectionObserver" in window && new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    [].forEach.call(document.querySelectorAll(".reveal"), function (el) { io ? io.observe(el) : el.classList.add("in"); });
+
+    // Statement: words fill grey to white in reading order as the section scrolls by
+    var big = document.querySelector("[data-fill]");
+    var words = big.textContent.trim().split(/\s+/);
+    big.innerHTML = words.map(function (w) { return '<span class="w">' + w + "</span>"; }).join(" ");
+    var spans = [].slice.call(big.querySelectorAll(".w"));
+    var from = [76, 83, 79], to = [242, 243, 240], soft = 3;
+    function mix(f) { return "rgb(" + from.map(function (c, i) { return Math.round(c + (to[i] - c) * f); }).join(",") + ")"; }
+
+    // Hero photo drifts slowly
+    var drift = document.querySelector("[data-drift] img");
+    var desk = window.matchMedia("(min-width: 901px)");
+
+    var ticking = false;
+    function onScroll() {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(function () {
+        ticking = false;
+        var vh = window.innerHeight, r = big.getBoundingClientRect();
+        var p = (vh * 0.85 - r.top) / (r.height + vh * 0.35);
+        p = Math.max(0, Math.min(1, p));
+        var head = p * (spans.length + soft);
+        spans.forEach(function (s, i) { s.style.color = mix(Math.max(0, Math.min(1, (head - i) / soft))); });
+        if (desk.matches && root.classList.contains("ready")) {
+          var y = Math.min(window.scrollY, vh);
+          drift.style.translate = "0 " + (y * 0.12).toFixed(1) + "px";
+        }
+      });
+    }
+    if (!reduce) { window.addEventListener("scroll", onScroll, { passive: true }); onScroll(); }
+  })();
+  </script>
 </body>
 </html>

@@ -8,7 +8,12 @@ module.exports = {
         mono: ['"IBM Plex Mono"', "ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
       },
       colors: {
-        ink: "#111a17",
+        ink: {
+          DEFAULT: "#111a17",
+          hover: "#27312d",
+          2: "#434d48",
+          3: "#65706a",
+        },
         paper: "#f6f7f4",
         line: "#dfe3dc",
         moss: {
