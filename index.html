@@ -70,6 +70,9 @@
     "Sentry",
     "FastAPI",
     "Vue",
+    "Search Engine Optimization",
+    "Generative Engine Optimization",
+    "Server Administration",
     "REST APIs"
   ]
 }
@@ -77,6 +80,28 @@
 </head>
 <body>
   <a href="#main" class="skip">Skip to main content</a>
+
+  <!-- Compact header: appears once the pinned hero is covered -->
+  <header class="topbar" id="topbar">
+    <div class="wrap">
+      <a href="#top" class="brand">Snipher Marube</a>
+      <nav class="topnav" aria-label="Sections">
+        <a href="#projects">Work</a>
+        <a href="#open-source">Open source</a>
+        <a href="#services">Services</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="topbar-end">
+        <ul class="socials" aria-label="Social profiles">
+          <li><a href="https://github.com/snipher-marube" target="_blank" rel="noopener noreferrer" aria-label="GitHub, snipher-marube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/abel-marube-2653403a1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn, Snipher Marube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+          <li><a href="https://x.com/snipherdev" target="_blank" rel="noopener noreferrer" aria-label="X, @snipherdev (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5L9 13 0 1.2h7.6l5.2 6.9 6.1-6.9zm-1.3 19.4h2L6.5 3.3H4.3l13.3 17.3z"/></svg></a></li>
+        </ul>
+        <a href="mailto:sniphermarube@gmail.com" class="btn btn-light btn-sm">Email me</a>
+      </div>
+    </div>
+  </header>
 
   <main id="main" tabindex="-1">
 
@@ -90,6 +115,7 @@
           <a href="#top" class="on" aria-current="page">Intro</a>
           <a href="#projects">Work</a>
           <a href="#open-source">Open source</a>
+          <a href="#services">Services</a>
           <a href="#stack">Stack</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -108,25 +134,23 @@
       </h1>
 
       <div class="about">
-        <p class="label mono rise" style="--d:.45s"><i></i>About</p>
-        <p class="rise" style="--d:.5s">Full-stack software engineer in Nairobi. I build web platforms with Python and Django and keep them running in production.</p>
-        <a href="#projects" class="btn btn-ink rise" style="--d:.55s">
-          View projects
-          <span class="disc down" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span>
-        </a>
+        <p class="lead rise" style="--d:.45s">Backend engineer in Nairobi. I build Python platforms and keep them running in production.</p>
+        <div class="cta rise" style="--d:.55s">
+          <a href="#projects" class="btn btn-ink">
+            View projects
+            <span class="disc down" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span>
+          </a>
+          <ul class="socials hero-socials" aria-label="Social profiles">
+          <li><a href="https://github.com/snipher-marube" target="_blank" rel="noopener noreferrer" aria-label="GitHub, snipher-marube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/abel-marube-2653403a1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn, Snipher Marube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+          <li><a href="https://x.com/snipherdev" target="_blank" rel="noopener noreferrer" aria-label="X, @snipherdev (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5L9 13 0 1.2h7.6l5.2 6.9 6.1-6.9zm-1.3 19.4h2L6.5 3.3H4.3l13.3 17.3z"/></svg></a></li>
+        </ul>
+        </div>
       </div>
 
       <figure class="hero-photo" data-drift>
         <img src="assets/img/snipher-marube.jpg" srcset="assets/img/snipher-marube-400.jpg 400w, assets/img/snipher-marube.jpg 800w" sizes="(min-width: 901px) 830px, 100vw" alt="Portrait of Snipher Marube" width="800" height="800" fetchpriority="high" decoding="async">
       </figure>
-
-      <div class="plate rise" style="--d:.7s" aria-hidden="true">
-        <span class="mark">SM</span>
-        <span>
-          <span class="name">snipher.marube</span><br>
-          <span class="role">Python · Django · PostgreSQL</span>
-        </span>
-      </div>
 
       <div class="stats">
         <div class="stat stat-dark rise" style="--d:.6s">
@@ -146,16 +170,15 @@
       <aside class="side" aria-label="Status and latest build">
         <span class="chip rise" style="--d:.5s">
           <span class="tick" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m3.5 8.5 3 3 6-7"/></svg></span>
-          Open to freelance builds
+          Open to freelance and full-time work
         </span>
-        <p class="avail rise" style="--d:.58s">Available for<br>backend and<br><span><i></i>full-stack roles</span></p>
 
         <div class="latest rise" style="--d:.72s">
           <div class="latest-head">
-            <span>Latest build<b>Math Tutor AI</b></span>
+            <span>Latest build<b>ARCx</b></span>
             <span class="mono">[2026]</span>
           </div>
-          <a class="latest-card" href="https://github.com/snipher-marube/math-tutor-ai" target="_blank" rel="noopener noreferrer" aria-label="Math Tutor AI on GitHub (opens in a new tab)">
+          <a class="latest-card" href="https://arcx.readthedocs.io/en/latest/" target="_blank" rel="noopener noreferrer" aria-label="ARCx documentation (opens in a new tab)">
             <span class="sum" aria-hidden="true">7+5=<s>75</s></span>
             <span class="hint">Spots the mistake and explains what &ldquo;+&rdquo; means. Runs offline.</span>
             <span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
@@ -168,8 +191,8 @@
   <!-- Bar -->
   <div class="bar" aria-hidden="true">
     <div class="wrap">
-      <span class="k">6 live <em>/ 2 open source</em></span>
-      <a href="#about" class="mid k" tabindex="-1">Scroll down <span class="arrow"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a>
+      <span class="k">6 live platforms <em>/ 2 open source</em></span>
+      <a href="#about" class="mid k" tabindex="-1">See the work <span class="arrow"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a>
       <span class="k right"><em>Built, shipped,</em> maintained</span>
     </div>
   </div>
@@ -190,7 +213,7 @@
         <div class="panel reveal">
           <div class="section-head">
             <h2 id="projects-heading">Six platforms<br>in production</h2>
-            <p>Everything here is running on a real domain. Each entry shows my role, how the system is built and the stack it runs on.</p>
+            <p>The first six are running on real domains, the last is a working demo. Each entry shows my role, how the system is built and the stack it runs on.</p>
           </div>
 
           <article class="proj">
@@ -288,6 +311,22 @@
               <div class="tags"><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">JavaScript</span><span class="tag">Linux VPS</span></div>
             </div>
           </article>
+
+          <article class="proj">
+            <span class="idx mono">07</span>
+            <div>
+              <h3>Millenium Work Depot</h3>
+              <p class="what">Coworking space and boardroom booking, Karen, Nairobi</p>
+              <a class="project-link" href="https://millenium-demo.onrender.com/" target="_blank" rel="noopener noreferrer"><span class="repo-dot" aria-hidden="true"></span><span class="sr-only">Demo: </span>millenium-demo.onrender.com<span class="sr-only"> (opens in a new tab)</span></a>
+              <dl class="facts"><div><dt>Role</dt><dd>Full-stack developer</dd></div><div><dt>Status</dt><dd>Working demo on Render</dd></div></dl>
+            </div>
+            <div class="body">
+              <p>Website and booking system for a coworking space in Karen. Visitors compare plans from day passes to private and virtual offices, book a tour or enquire, and members book the boardroom by the hour.</p>
+              <h4 class="mono">How it's built</h4>
+              <ul><li>Boardroom booking runs off a live availability grid. Slots are checked on the server when a booking is made, so two people can never hold the same hour.</li><li>Members sign in and book against a monthly hours allowance that comes with their plan, while guests can request a slot.</li><li>Every plan links to an enquiry form that arrives pre-filled with that plan, alongside pages for tours, events, event hosting, news and a gallery.</li><li>Images are served as WebP with hashed static file names, so pages load fast and stay cached between deploys.</li></ul>
+              <div class="tags"><span class="tag">Django</span><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Render</span></div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -298,22 +337,23 @@
         <div class="panel reveal">
           <div class="section-head">
             <h2 id="open-source-heading">Open source</h2>
-            <p>A tutor I build in the open, and a template GitHub ships to every developer who opens a Django codespace.</p>
+            <p>An offline maths tutor I build in the open, and a template GitHub ships to every developer who opens a Django codespace.</p>
           </div>
 
           <article class="proj">
             <span class="idx mono">01</span>
             <div>
-              <h3>Math Tutor AI</h3>
+              <h3>ARCx</h3>
               <p class="what">Offline maths tutor for Grades 1 to 3</p>
-              <a class="project-link" href="https://github.com/snipher-marube/math-tutor-ai" target="_blank" rel="noopener noreferrer"><span class="repo-dot" aria-hidden="true"></span>snipher-marube/math-tutor-ai<span class="sr-only"> (opens in a new tab)</span></a>
-              <dl class="facts"><div><dt>Role</dt><dd>Creator and maintainer</dd></div><div><dt>Status</dt><dd>v0.3, early stage, Windows and Linux installers</dd></div></dl>
+              <a class="project-link" href="https://arcx.readthedocs.io/en/latest/" target="_blank" rel="noopener noreferrer"><span class="repo-dot" aria-hidden="true"></span>arcx.readthedocs.io<span class="sr-only"> (opens in a new tab)</span></a>
+              <a class="project-link" href="https://github.com/snipher-marube/arcx" target="_blank" rel="noopener noreferrer"><span class="repo-dot" aria-hidden="true"></span>snipher-marube/arcx<span class="sr-only"> (opens in a new tab)</span></a>
+              <dl class="facts"><div><dt>Role</dt><dd>Creator and maintainer</dd></div><div><dt>Status</dt><dd>Working, with Windows, Linux and Raspberry Pi 5 installs</dd></div></dl>
             </div>
             <div class="body">
-              <p>Open-source maths tutor for Kenyan children in Lower Primary, aligned to the CBE curriculum. It runs entirely on the learner's laptop, with no internet, data bundle or cloud account.</p>
+              <p>ARCx (Assisted Reading &amp; Counting) is an open-source maths tutor for Kenyan children in Lower Primary, aligned to the CBE curriculum. It runs entirely on a learner's device, or on one school computer that serves a whole classroom of tablets, with no internet, data bundle or cloud account.</p>
               <h4 class="mono">How it's built</h4>
-              <ul><li>A teaching engine in Python decides what each child learns next, generates problems and works out the answers itself. Correct answers are always calculated in code, never trusted to the model.</li><li>Answer checking recognises specific mistakes, so 7&nbsp;+&nbsp;5&nbsp;=&nbsp;75 gets help with what &ldquo;+&rdquo; means, and hints come before answers.</li><li>A small local model through Ollama only handles wording and Kenyan stories. FastAPI serves the engine to a Vue frontend on the same machine.</li><li>Counting and Grade 1 to 2 addition work end to end today.</li></ul>
-              <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Vue</span><span class="tag">Ollama</span><span class="tag">pytest</span></div>
+              <ul><li>A Python teaching engine places each child, moves them skill by skill to mastery and schedules spaced review. Correct answers are always calculated in code, never trusted to the model.</li><li>Answer checking recognises specific mistakes, so 7&nbsp;+&nbsp;5&nbsp;=&nbsp;75 gets help with what &ldquo;+&rdquo; means, and a hint ladder (nudge, picture, worked example) comes before answers.</li><li>FastAPI with Pydantic serves the engine and a Vue 3 + Vite frontend as one process. A service worker keeps it working offline, and SQLite in WAL mode with versioned migrations stores progress safely.</li><li>A small local model (Qwen2.5 1.5B through Ollama) only handles wording, Kenyan stories and encouragement.</li><li>Hub mode lets tablets on the same Wi-Fi share one computer, behind a grown-ups PIN with PBKDF2 hashing, signed HMAC tokens and lockout. The Raspberry Pi 5 hub image encrypts its data with LUKS2.</li><li>Teacher tools cover class progress, weekly plans, term reports and worksheets. Skills are edited as YAML, and a separate FastAPI county service receives aggregate figures only, with no learner names.</li><li>Shipped as a Windows installer (PyInstaller, Inno Setup), a Linux .deb and a pi-gen Raspberry Pi image, with docs in MkDocs on Read the Docs.</li></ul>
+              <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Pydantic</span><span class="tag">Vue 3</span><span class="tag">Vite</span><span class="tag">SQLite</span><span class="tag">Ollama</span><span class="tag">PyInstaller</span><span class="tag">Raspberry Pi</span><span class="tag">MkDocs</span><span class="tag">pytest</span></div>
             </div>
           </article>
 
@@ -335,6 +375,44 @@
       </div>
     </section>
 
+    <!-- Services -->
+    <section id="services" class="stack services" aria-labelledby="services-heading">
+      <div class="wrap">
+        <div class="panel reveal">
+          <div>
+            <h2 id="services-heading">What I<br>can do<br>for you</h2>
+            <p class="lede">Beyond writing the code: getting a product found, shipped and kept running.</p>
+          </div>
+          <dl class="groups">
+            <div class="group lit">
+              <dt>Product discovery and scoping</dt>
+              <dd><p>Turning an idea into a clear scope: users, features, data model, MVP cut, timeline and cost, before any code is written.</p></dd>
+            </div>
+            <div class="group">
+              <dt>Full-stack development</dt>
+              <dd><p>Web platforms and APIs in Django, FastAPI and Vue, from the first data model to production.</p></dd>
+            </div>
+            <div class="group">
+              <dt>Search engine optimisation (SEO)</dt>
+              <dd><p>Technical SEO: page speed, structured data, sitemaps, metadata and crawlable, accessible markup.</p></dd>
+            </div>
+            <div class="group">
+              <dt>Generative engine optimisation (GEO)</dt>
+              <dd><p>AI SEO, so your business is found and cited in answers from ChatGPT, Gemini, Perplexity and Google AI Overviews.</p></dd>
+            </div>
+            <div class="group">
+              <dt>Deployment and CI/CD</dt>
+              <dd><p>Automated builds, tests and releases with GitHub Actions to a VPS, Render, Vercel or Heroku, plus installers for offline apps.</p></dd>
+            </div>
+            <div class="group">
+              <dt>Server management</dt>
+              <dd><p>Linux server setup, hardening, SSL, backups, monitoring with Sentry and keeping things updated after launch.</p></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
     <!-- Stack -->
     <section id="stack" class="stack" aria-labelledby="stack-heading">
       <div class="wrap">
@@ -346,11 +424,11 @@
           <dl class="groups">
             <div class="group lit">
               <dt class="mono">Backend</dt>
-              <dd><span class="tag">Python</span><span class="tag">Django</span><span class="tag">Django REST Framework</span><span class="tag">FastAPI</span></dd>
+              <dd><span class="tag">Python</span><span class="tag">Django</span><span class="tag">Django REST Framework</span><span class="tag">FastAPI</span><span class="tag">Pydantic</span></dd>
             </div>
             <div class="group">
               <dt class="mono">Databases</dt>
-              <dd><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">Redis</span></dd>
+              <dd><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">Redis</span></dd>
             </div>
             <div class="group">
               <dt class="mono">Background jobs</dt>
@@ -358,15 +436,15 @@
             </div>
             <div class="group">
               <dt class="mono">Frontend</dt>
-              <dd><span class="tag">JavaScript</span><span class="tag">Vue</span><span class="tag">HTML</span><span class="tag">Tailwind CSS</span></dd>
+              <dd><span class="tag">JavaScript</span><span class="tag">Vue 3</span><span class="tag">Vite</span><span class="tag">HTML</span><span class="tag">Tailwind CSS</span></dd>
             </div>
             <div class="group">
               <dt class="mono">CI/CD and deployment</dt>
-              <dd><span class="tag">GitHub Actions</span><span class="tag">Linux VPS</span><span class="tag">Vercel</span><span class="tag">Heroku</span><span class="tag">Supabase</span></dd>
+              <dd><span class="tag">GitHub Actions</span><span class="tag">Linux VPS</span><span class="tag">Render</span><span class="tag">Vercel</span><span class="tag">Heroku</span><span class="tag">PyInstaller</span><span class="tag">Supabase</span></dd>
             </div>
             <div class="group">
-              <dt class="mono">Monitoring</dt>
-              <dd><span class="tag">Sentry</span></dd>
+              <dt class="mono">Monitoring and local AI</dt>
+              <dd><span class="tag">Sentry</span><span class="tag">Ollama</span></dd>
             </div>
           </dl>
         </div>
@@ -399,6 +477,11 @@
   <footer class="foot-bar">
     <div class="wrap mono">
       <span>&copy; <span id="year">2026</span> Snipher Marube</span>
+      <ul class="socials" aria-label="Social profiles">
+          <li><a href="https://github.com/snipher-marube" target="_blank" rel="noopener noreferrer" aria-label="GitHub, snipher-marube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/abel-marube-2653403a1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn, Snipher Marube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+          <li><a href="https://x.com/snipherdev" target="_blank" rel="noopener noreferrer" aria-label="X, @snipherdev (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5L9 13 0 1.2h7.6l5.2 6.9 6.1-6.9zm-1.3 19.4h2L6.5 3.3H4.3l13.3 17.3z"/></svg></a></li>
+        </ul>
       <span>Nairobi, Kenya · HTML + Tailwind CSS on GitHub Pages</span>
     </div>
   </footer>
@@ -492,6 +575,11 @@
       });
     }
     if (!reduce) { window.addEventListener("scroll", onScroll, { passive: true }); onScroll(); }
+
+    // Compact header shows once the dark sections have covered the pinned hero
+    var topbar = document.getElementById("topbar"), about = document.getElementById("about");
+    function onTop() { topbar.classList.toggle("show", about.getBoundingClientRect().top < 64); }
+    window.addEventListener("scroll", onTop, { passive: true }); onTop();
   })();
   </script>
 </body>
