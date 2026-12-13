@@ -79,8 +79,9 @@ a:focus-visible, button:focus-visible {
 .hero-inner { position: relative; height: 100%; }
 
 .hero-photo {
-  position: absolute; bottom: 0; left: 54%;
-  height: 92%; aspect-ratio: 1 / 1; transform: translateX(-50%);
+  /* Centred at 54% with left/margin, not translateX(-50%): a half-pixel transform leaves a 1px seam on the masked edges */
+  position: absolute; bottom: 0; left: calc(54% - .46 * clamp(720px, 100svh, 940px));
+  height: 92%; aspect-ratio: 1 / 1;
   z-index: 1; pointer-events: none;
 }
 .hero-photo img {
